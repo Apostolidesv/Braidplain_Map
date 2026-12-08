@@ -1,0 +1,685 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 80,
+        "Study_ID": "BP80",
+        "Region": "Kenai-Chugach",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7542256584173714,
+        "NDVI_Trend_perYear": 0.009940113771605204,
+        "Usable_Years": 3.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.3921899099764,
+          60.08273414196125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 81,
+        "Study_ID": "BP81",
+        "Region": "Kenai-Chugach",
+        "Has_Lake": true,
+        "Median_NDVI": 0.6991314015490177,
+        "NDVI_Trend_perYear": 0.008827597763804231,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.1844654131368,
+          60.56182471786251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 82,
+        "Study_ID": "BP82",
+        "Region": "Kenai-Chugach",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7769996825646641,
+        "NDVI_Trend_perYear": 0.005417402367917603,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.4720976039766,
+          60.74105023628184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 83,
+        "Study_ID": "BP83",
+        "Region": "Kenai-Chugach",
+        "Has_Lake": true,
+        "Median_NDVI": 0.642381166439899,
+        "NDVI_Trend_perYear": 0.008591076168601022,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.9113407191103,
+          61.04333267082266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 84,
+        "Study_ID": "BP84",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.5194757753468247,
+        "NDVI_Trend_perYear": 0.004437600445728149,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.8142556897457,
+          62.06012267470728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 85,
+        "Study_ID": "BP85",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.5586329182449472,
+        "NDVI_Trend_perYear": 0.006457642188419401,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.9418479514069,
+          61.4497570269516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 86,
+        "Study_ID": "BP86",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.6370280268133334,
+        "NDVI_Trend_perYear": 0.008466526527540362,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -144.4875301638317,
+          60.53313743220083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 87,
+        "Study_ID": "BP87",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7617433432557454,
+        "NDVI_Trend_perYear": 0.002480236284277402,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -142.8393368472411,
+          60.15772449834294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 88,
+        "Study_ID": "BP88",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.4963169722004042,
+        "NDVI_Trend_perYear": 0.005890286566661757,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.1500942878841,
+          60.84013795155158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 89,
+        "Study_ID": "BP89",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.6533861678569275,
+        "NDVI_Trend_perYear": 0.00508244294085728,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -142.3370845513132,
+          60.83997339124384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 90,
+        "Study_ID": "BP90",
+        "Region": "Northern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.3255965380670486,
+        "NDVI_Trend_perYear": 0.002787177611885907,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -136.0991942518498,
+          60.06868328753932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 91,
+        "Study_ID": "BP91",
+        "Region": "Northern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.5822031907373373,
+        "NDVI_Trend_perYear": 0.003254225561434337,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.7295776149273,
+          59.89966422730301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 92,
+        "Study_ID": "BP92",
+        "Region": "Northern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": null,
+        "NDVI_Trend_perYear": null,
+        "Usable_Years": null,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.4662000959608,
+          59.75105933229147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 93,
+        "Study_ID": "BP93",
+        "Region": "Northern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7479206453256403,
+        "NDVI_Trend_perYear": 0.006845373899763861,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.4205799301766,
+          59.68866613108112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 94,
+        "Study_ID": "BP94",
+        "Region": "Northern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.8609773589550668,
+        "NDVI_Trend_perYear": 0.003986290828727648,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -133.7850463877305,
+          58.2419998982895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 95,
+        "Study_ID": "BP95",
+        "Region": "Northern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.8574729263409099,
+        "NDVI_Trend_perYear": 0.002337490398409144,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -133.2593731233597,
+          58.14594211217509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 96,
+        "Study_ID": "BP96",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.4025445880057483,
+        "NDVI_Trend_perYear": 0.003453865655118617,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.9793750375655,
+          57.54534573367156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 97,
+        "Study_ID": "BP97",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7950172983094799,
+        "NDVI_Trend_perYear": 0.00269306237172048,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.7274208222028,
+          56.93944351940556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 98,
+        "Study_ID": "BP98",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7849629647423624,
+        "NDVI_Trend_perYear": 0.004794379061021529,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.8566290813513,
+          56.46254763166104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 99,
+        "Study_ID": "BP99",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7157874167961764,
+        "NDVI_Trend_perYear": 0.003987369514821418,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.8191606155207,
+          56.41045157344556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 100,
+        "Study_ID": "BP100",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7934596568898005,
+        "NDVI_Trend_perYear": 0.001230418477464401,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.7859525181966,
+          56.55031342290809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 101,
+        "Study_ID": "BP101",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7636127397497761,
+        "NDVI_Trend_perYear": 0.007919556398942543,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.6508287572287,
+          56.48493082992249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 102,
+        "Study_ID": "BP102",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.5107115720892224,
+        "NDVI_Trend_perYear": 0.01518178649048842,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.0658125943047,
+          56.25832255323654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 103,
+        "Study_ID": "BP103",
+        "Region": "Southern Coast Mountains",
+        "Has_Lake": true,
+        "Median_NDVI": 0.8033011175636495,
+        "NDVI_Trend_perYear": 0.00239643787161181,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -129.5951947432366,
+          56.2908807323529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 104,
+        "Study_ID": "BP104",
+        "Region": "Alaska Peninsula",
+        "Has_Lake": true,
+        "Median_NDVI": 0.6920763331797811,
+        "NDVI_Trend_perYear": -0.002224656785779123,
+        "Usable_Years": 3.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.7270472277887,
+          58.89735473009039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 105,
+        "Study_ID": "BP105",
+        "Region": "Alaska Peninsula",
+        "Has_Lake": true,
+        "Median_NDVI": 0.6971140846492356,
+        "NDVI_Trend_perYear": -0.000811050300767055,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.3890802301387,
+          58.81355651032984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 106,
+        "Study_ID": "BP106",
+        "Region": "Kenai-Chugach",
+        "Has_Lake": true,
+        "Median_NDVI": 0.6527758772176313,
+        "NDVI_Trend_perYear": 0.003297003363124929,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.2332086550493,
+          59.51531937400592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 107,
+        "Study_ID": "BP107",
+        "Region": "Kenai-Chugach",
+        "Has_Lake": true,
+        "Median_NDVI": 0.7688626755017497,
+        "NDVI_Trend_perYear": 0.00341178683948228,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.2891067828103,
+          60.42804016640617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 108,
+        "Study_ID": "BP108",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.1059740204773748,
+        "NDVI_Trend_perYear": 0.004071869444759151,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -144.3275590153113,
+          61.32809139747967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 109,
+        "Study_ID": "BP109",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.4745102794439638,
+        "NDVI_Trend_perYear": 0.008110545737685068,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.7751777279676,
+          61.74085062702838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 110,
+        "Study_ID": "BP110",
+        "Region": "Eastern Alaska Range",
+        "Has_Lake": true,
+        "Median_NDVI": 0.3711631650433272,
+        "NDVI_Trend_perYear": 0.007906174290009444,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -146.9906536753749,
+          63.3785231400608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 111,
+        "Study_ID": "BP111",
+        "Region": "Eastern Alaska Range",
+        "Has_Lake": true,
+        "Median_NDVI": 0.3688382250266451,
+        "NDVI_Trend_perYear": -0.00246840345948384,
+        "Usable_Years": 4.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -144.6414609229931,
+          63.15069439300983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 112,
+        "Study_ID": "BP112",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.5058701667002785,
+        "NDVI_Trend_perYear": 0.001945943298885922,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -142.8773163227136,
+          62.26334405265877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "BP": 113,
+        "Study_ID": "BP113",
+        "Region": "Wrangell-St Elias",
+        "Has_Lake": true,
+        "Median_NDVI": 0.4883276251111321,
+        "NDVI_Trend_perYear": 0.001321557862798341,
+        "Usable_Years": 5.0,
+        "Data_Source": "FULL_Alaska_Integrated_NDVI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -142.0809046676987,
+          62.0750421985394
+        ]
+      }
+    }
+  ]
+}
