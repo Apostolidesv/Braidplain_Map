@@ -1,0 +1,768 @@
+
+/* ========================================
+   GENERAL WEBSITE STYLING
+======================================== */
+
+:root {
+
+    --primary: #174d5a;
+    --dark: #163d45;
+    --background: #edf2f3;
+    --white: #ffffff;
+    --text: #304f58;
+    --border: #d4dfe2;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+
+    font-family: 'Titillium Web', sans-serif;
+
+    background: var(--background);
+    color: var(--text);
+
+}
+
+body {
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+}
+
+
+/* ========================================
+   HEADER AND LOGOS
+======================================== */
+
+.site-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+    padding: 14px 22px;
+
+    border-bottom: 1px solid var(--border);
+
+    flex-shrink: 0;
+
+}
+
+.site-header h1 {
+
+    margin: 0;
+
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--dark);
+
+}
+
+.site-header p {
+
+    margin: 3px 0 0;
+
+    font-size: 14px;
+    color: #647b82;
+
+}
+
+.logos {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.logos img {
+
+    height: 58px;
+    width: auto;
+    max-width: 85px;
+
+    object-fit: contain;
+
+}
+
+
+/* ========================================
+   MAIN WEBSITE LAYOUT
+======================================== */
+
+.app-layout {
+
+    display: flex;
+    flex: 1;
+
+    min-height: 0;
+
+}
+
+.sidebar {
+
+    width: 340px;
+    flex-shrink: 0;
+
+    overflow-y: auto;
+
+    padding: 12px;
+
+    background: var(--background);
+
+    border-right: 1px solid var(--border);
+
+}
+
+.map-container {
+
+    position: relative;
+
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+
+}
+
+#map {
+
+    width: 100%;
+    height: 100%;
+
+    background: #e9eff1;
+
+}
+
+
+/* ========================================
+   INFORMATION CARDS
+======================================== */
+
+.info-card {
+
+    background: white;
+
+    padding: 16px;
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(26, 56, 64, 0.10);
+
+}
+
+.info-card h2 {
+
+    font-size: 19px;
+    font-weight: 700;
+
+    color: var(--dark);
+
+    margin: 0 0 12px;
+
+}
+
+.info-card h3 {
+
+    font-size: 15px;
+    font-weight: 700;
+
+    color: var(--primary);
+
+    margin: 15px 0 5px;
+
+}
+
+.info-card p {
+
+    font-size: 14px;
+    line-height: 1.55;
+
+    margin-bottom: 10px;
+
+}
+
+.info-card a {
+
+    color: #176d89;
+
+}
+
+.equation {
+
+    background: #edf4f4;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-align: center;
+
+    margin: 10px 0;
+
+}
+
+
+/* ========================================
+   MAP CONTROLS
+======================================== */
+
+.region-buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+
+    margin-bottom: 12px;
+
+}
+
+.region-btn {
+
+    border: 1px solid var(--border);
+
+    border-radius: 6px;
+
+    background: white;
+    color: var(--text);
+
+    padding: 8px 10px;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+}
+
+.region-btn:hover {
+
+    background: #e8f0f1;
+
+}
+
+.region-btn.active {
+
+    background: var(--primary);
+    color: white;
+
+    border-color: var(--primary);
+
+}
+
+.region-btn:disabled {
+
+    opacity: 0.45;
+    cursor: not-allowed;
+
+}
+
+.info-card > label {
+
+    display: block;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin: 12px 0 5px;
+
+}
+
+.form-select {
+
+    font-size: 14px;
+
+    border-color: var(--border);
+
+}
+
+.form-check {
+
+    margin-top: 8px;
+
+    font-size: 14px;
+
+}
+
+.form-check-input:checked {
+
+    background-color: var(--primary);
+    border-color: var(--primary);
+
+}
+
+.btn-primary {
+
+    background-color: var(--primary);
+    border-color: var(--primary);
+
+}
+
+.btn-primary:hover {
+
+    background-color: var(--dark);
+    border-color: var(--dark);
+
+}
+
+.small-note {
+
+    font-size: 12px !important;
+    color: #647b82;
+
+    margin-top: 8px;
+
+}
+
+.status {
+
+    margin-top: 10px;
+
+    font-size: 12px;
+    color: #647b82;
+
+}
+
+
+/* ========================================
+   BRAIDPLAIN SYMBOLS
+======================================== */
+
+.bp-symbol {
+
+    background: transparent !important;
+    border: none !important;
+
+}
+
+.bp-symbol svg {
+
+    display: block;
+
+    overflow: visible;
+
+    filter: drop-shadow(
+        0 1px 2px rgba(0, 0, 0, 0.35)
+    );
+
+}
+
+.bp-symbol:hover svg {
+
+    transform: scale(1.2);
+
+}
+
+
+/* ========================================
+   MAP LEGEND
+======================================== */
+
+.map-legend {
+
+    position: absolute;
+
+    right: 15px;
+    bottom: 30px;
+
+    z-index: 800;
+
+    width: 225px;
+    max-height: 75%;
+
+    overflow-y: auto;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-radius: 10px;
+
+    padding: 12px 15px;
+
+    box-shadow: 0 3px 15px rgba(26, 56, 64, 0.20);
+
+    font-size: 13px;
+
+}
+
+.map-legend summary {
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    color: var(--dark);
+
+}
+
+.map-legend h3 {
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin: 12px 0 8px;
+
+}
+
+.legend-row {
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 5px 0;
+
+}
+
+.swatch {
+
+    display: inline-block;
+
+    width: 19px;
+    height: 15px;
+
+    border: 1px solid #9caab0;
+
+    flex-shrink: 0;
+
+}
+
+.legend-circle {
+
+    display: inline-block;
+
+    width: 16px;
+    height: 16px;
+
+    border-radius: 50%;
+
+    background: #707070;
+
+    border: 1px solid #444;
+
+    flex-shrink: 0;
+
+}
+
+.legend-x {
+
+    display: inline-block;
+
+    width: 18px;
+
+    text-align: center;
+
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 18px;
+
+    color: #707070;
+
+    flex-shrink: 0;
+
+}
+
+.legend-square {
+
+    width: 14px;
+    height: 14px;
+
+    background: #707070;
+
+    flex-shrink: 0;
+
+}
+
+.legend-line {
+
+    display: inline-block;
+
+    width: 20px;
+
+    border-top: 3px dashed #d32f2f;
+
+    flex-shrink: 0;
+
+}
+
+.map-legend small {
+
+    display: block;
+
+    font-size: 11px;
+    color: #647b82;
+
+}
+
+
+/* ========================================
+   MAP POPUPS
+======================================== */
+
+.leaflet-popup-content {
+
+    font-family: 'Titillium Web', sans-serif;
+
+    font-size: 14px;
+
+    max-height: 280px;
+
+    overflow-y: auto;
+
+}
+
+.popup-title {
+
+    font-size: 18px;
+    font-weight: 700;
+
+    color: var(--primary);
+
+    margin-bottom: 10px;
+
+}
+
+.popup-row {
+
+    margin: 5px 0;
+
+}
+
+.popup-note {
+
+    font-size: 11px;
+    color: #647b82;
+
+    margin-top: 10px;
+
+}
+
+
+/* ========================================
+   LINKEDIN BOX
+======================================== */
+
+.connect-card {
+
+    border-top: 4px solid #0a66c2;
+
+}
+
+.linkedin-button {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 8px;
+
+    background: #0a66c2;
+
+    padding: 10px 8px;
+
+    border-radius: 6px;
+
+    color: white !important;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+}
+
+.linkedin-button:hover {
+
+    background: #004182;
+
+}
+
+.linkedin-icon {
+
+    font-size: 19px;
+    font-weight: 700;
+
+}
+
+.researcher-name {
+
+    margin: 12px 0 0 !important;
+
+    font-size: 12px !important;
+
+    text-align: center;
+
+    color: #647b82;
+
+}
+
+
+/* ========================================
+   TABLET LAYOUT
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .sidebar {
+        width: 290px;
+    }
+
+    .site-header h1 {
+        font-size: 22px;
+    }
+
+    .logos img {
+        height: 45px;
+    }
+
+}
+
+
+/* ========================================
+   SMARTPHONE LAYOUT
+======================================== */
+
+@media (max-width: 767.98px) {
+
+    body {
+
+        display: block;
+        overflow-y: auto;
+
+        height: auto;
+
+    }
+
+    .site-header {
+
+        flex-wrap: wrap;
+
+        padding: 10px 12px;
+
+        gap: 10px;
+
+    }
+
+    .site-header h1 {
+
+        font-size: 21px;
+
+    }
+
+    .site-header p {
+
+        font-size: 12px;
+
+    }
+
+    .logos {
+
+        gap: 10px;
+
+    }
+
+    .logos img {
+
+        height: 34px;
+        max-width: 55px;
+
+    }
+
+    .app-layout {
+
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .sidebar {
+
+        width: 100%;
+
+        overflow: visible;
+
+        padding: 8px;
+
+        border-right: none;
+
+    }
+
+    .map-container {
+
+        height: 72vh;
+        height: 72dvh;
+
+        min-height: 350px;
+
+        flex: none;
+
+    }
+
+    .map-legend {
+
+        right: 8px;
+        bottom: 28px;
+
+        width: 170px;
+
+        max-height: 65%;
+
+        padding: 8px 10px;
+
+        font-size: 11px;
+
+    }
+
+    .map-legend summary {
+
+        font-size: 14px;
+
+    }
+
+    .map-legend h3 {
+
+        font-size: 12px;
+
+    }
+
+    .region-btn {
+
+        min-height: 44px;
+
+        padding: 10px 12px;
+
+    }
+
+    .form-select {
+
+        min-height: 44px;
+
+        font-size: 16px;
+
+    }
+
+    .leaflet-popup-content {
+
+        font-size: 13px;
+
+        max-width: 220px;
+
+    }
+
+}
